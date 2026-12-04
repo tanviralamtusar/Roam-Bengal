@@ -894,7 +894,7 @@ function TourEditor() {
                   <div className="grid gap-5 sm:grid-cols-2">
                     <TextField
                       label="Map embed URL"
-                      hint="An embeddable map URL, not a share link."
+                      hint="Paste a Google Maps link or the Share → Embed a map HTML."
                       value={form.map_embed}
                       onChange={(v) => set("map_embed", v)}
                     />

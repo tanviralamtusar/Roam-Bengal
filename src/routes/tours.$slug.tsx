@@ -15,6 +15,7 @@ import tripadvisorImg from "@/assets/tripadvisor.webp";
 import googleReviewsImg from "@/assets/google_reviews_regenerated.webp";
 import { getTourBySlug, listPublishedPosts, listPublishedTours } from "@/lib/site-content.functions";
 import { getSeoMeta } from "@/lib/seo.functions";
+import { resolveMapEmbedSrc } from "@/lib/map-embed";
 import { buildSeoMeta } from "@/lib/seo-head";
 import { toTourDTO } from "@/lib/tour-dto";
 import { useTourDraft } from "@/lib/tour-preview";
@@ -455,11 +456,11 @@ function TourDetail() {
                 </Section>
               ) : null}
 
-              {tour.mapEmbed ? (
+              {resolveMapEmbedSrc(tour.mapEmbed) ? (
                 <Section id="map" title="🗺️ Tour Map">
                   <div className="aspect-video overflow-hidden rounded-xl border border-rule">
                     <iframe
-                      src={tour.mapEmbed}
+                      src={resolveMapEmbedSrc(tour.mapEmbed) ?? undefined}
                       title={`${tour.title} route map`}
                       className="h-full w-full"
                       loading="lazy"

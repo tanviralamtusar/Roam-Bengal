@@ -10,6 +10,7 @@ import { ContactScene } from "@/components/art/dhaka-scene";
 import { FormatText } from "@/components/ui/format-text";
 import { useSiteSettings } from "@/hooks/use-site-settings";
 import { imageMeta } from "@/lib/image-meta";
+import { resolveMapEmbedSrc } from "@/lib/map-embed";
 import { listPublishedTours } from "@/lib/site-content.functions";
 import { submitInquiry } from "@/lib/capture.functions";
 import { searchString } from "@/lib/search-params";
@@ -251,10 +252,10 @@ function Contact() {
 
         {/* Map */}
         <div className="mx-auto mb-[90px] max-w-[1160px] px-5 min-[640px]:px-10">
-          {contact.map_embed ? (
+          {resolveMapEmbedSrc(contact.map_embed) ? (
             <div className="aspect-[21/7] overflow-hidden rounded-[18px] border border-rule">
               <iframe
-                src={contact.map_embed}
+                src={resolveMapEmbedSrc(contact.map_embed) ?? undefined}
                 title={contact.map_label}
                 className="h-full w-full"
                 loading="lazy"
