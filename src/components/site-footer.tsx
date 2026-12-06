@@ -8,7 +8,7 @@ import { mediaSrcSet } from "@/lib/media-sizes";
 import { Mail, MapPin, Phone, type LucideIcon } from "lucide-react";
 import type { IconType } from "react-icons";
 import { FaLinkedinIn } from "react-icons/fa";
-import { SiFacebook, SiInstagram, SiTiktok, SiX } from "react-icons/si";
+import { SiFacebook, SiInstagram, SiPinterest, SiTiktok, SiX } from "react-icons/si";
 import bangladeshTourismImg from "@/assets/bangladesh.webp";
 import tripadvisorImg from "@/assets/trip23.webp";
 import paymentMethodsImg from "@/assets/payment-methods.webp";
@@ -19,9 +19,10 @@ const paymentBadge = { src: paymentMethodsImg, alt: "Secure payment: Visa, Maste
 // Social profiles under the intro, each icon in its own brand colour on a white chip.
 const socialLinks: { label: string; href: string; Icon: IconType; color: string }[] = [
   { label: "Facebook", href: "https://www.facebook.com/", Icon: SiFacebook, color: "#1877F2" },
-  { label: "Instagram", href: "https://www.instagram.com/", Icon: SiInstagram, color: "#E4405F" },
+  { label: "Instagram", href: "https://www.instagram.com/roambengal/", Icon: SiInstagram, color: "#E4405F" },
+  { label: "Pinterest", href: "https://www.pinterest.com/roambengal/", Icon: SiPinterest, color: "#E60023" },
   { label: "LinkedIn", href: "https://www.linkedin.com/", Icon: FaLinkedinIn, color: "#0A66C2" },
-  { label: "Twitter", href: "https://x.com/", Icon: SiX, color: "#000000" },
+  { label: "Twitter", href: "https://x.com/RoamBengal", Icon: SiX, color: "#000000" },
   { label: "TikTok", href: "https://www.tiktok.com/", Icon: SiTiktok, color: "#000000" },
 ];
 
