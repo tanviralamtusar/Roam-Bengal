@@ -18,7 +18,7 @@ const paymentBadge = { src: paymentMethodsImg, alt: "Secure payment: Visa, Maste
 
 // Social profiles under the intro, each icon in its own brand colour on a white chip.
 const socialLinks: { label: string; href: string; Icon: IconType; color: string }[] = [
-  { label: "Facebook", href: "https://www.facebook.com/", Icon: SiFacebook, color: "#1877F2" },
+  { label: "Facebook", href: "https://www.facebook.com/people/Roam-Bengal/61597329776617/", Icon: SiFacebook, color: "#1877F2" },
   { label: "Instagram", href: "https://www.instagram.com/roambengal/", Icon: SiInstagram, color: "#E4405F" },
   { label: "Pinterest", href: "https://www.pinterest.com/roambengal/", Icon: SiPinterest, color: "#E60023" },
   { label: "LinkedIn", href: "https://www.linkedin.com/", Icon: FaLinkedinIn, color: "#0A66C2" },

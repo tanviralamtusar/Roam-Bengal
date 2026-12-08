@@ -501,7 +501,7 @@ export const siteDefaults = {
     cta_link: "/contact",
     /** Label picks the icon: Facebook, X, LinkedIn, Instagram, Threads, Pinterest, Flickr, TikTok, YouTube. */
     social_links: [
-      { label: "Facebook", to: "https://www.facebook.com/" },
+      { label: "Facebook", to: "https://www.facebook.com/people/Roam-Bengal/61597329776617/" },
       { label: "X", to: "https://x.com/" },
       { label: "LinkedIn", to: "https://www.linkedin.com/" },
       { label: "Instagram", to: "https://www.instagram.com/" },
